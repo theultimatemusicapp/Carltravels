@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sony A7C II Unlocked: Custom Firmware, 7K RAW, Open Gate and Anamorphic Video | Carl Travels</title>
+    <link rel="canonical" href="https://carltravels.com/sony-a7cii-hack.html">
+    <meta name="description"
+        content="Sony A7C II beta tester Carl Tomich explores Benjamin’s independent custom firmware project, including persistent firmware, anamorphic desqueeze, experimental RAW and SSD recording.">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Sony A7C II Unlocked: Custom Firmware, 7K RAW, Open Gate and Anamorphic Video">
+    <meta property="og:description" content="Sony A7C II beta tester Carl Tomich explores Benjamin’s independent custom firmware project, including persistent firmware, anamorphic desqueeze, experimental RAW and SSD recording.">
+    <meta property="og:url" content="https://carltravels.com/sony-a7cii-hack.html">
+    <meta property="og:type" content="article">
+
+    <!-- Styles from Blog/Essays Page for consistency -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Bebas+Neue&display=swap');
+
+        :root {
+            --primary: #f5c518;
+            --secondary: #2a2a2a;
+            --dark: #1a1a1a;
+            --light: #d4d4d4;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--dark);
+            color: var(--light);
+            scroll-behavior: smooth;
+        }
+
+        main section[id] { scroll-margin-top: 6rem; }
+        .responsive-video { aspect-ratio: 16 / 9; }
+        .responsive-video iframe { width: 100%; height: 100%; border: 0; }
+        .review-copy p + p { margin-top: 1rem; }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(42, 42, 42, 0.9), rgba(26, 26, 26, 0.9));
+        }
+
+        .heading-font {
+            font-family: 'Bebas Neue', sans-serif;
+        }
+
+        .blog-card {
+            transition: all 0.3s ease;
+            background: linear-gradient(145deg, rgba(18, 18, 18, 0.96), rgba(10, 10, 10, 0.92));
+            border: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .card-overlay {
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0.6) 65%, rgba(0, 0, 0, 0.9) 100%);
+        }
+
+        .glass-card {
+            background: rgba(26, 26, 26, 0.68);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(14px);
+            box-shadow: 0 20px 45px -20px rgba(0, 0, 0, 0.5);
+        }
+
+        .blog-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+
+        .navbar {
+            backdrop-filter: blur(10px);
+            background-color: rgba(26, 26, 26, 0.9);
+            transition: all 0.3s ease;
+        }
+
+        .navbar.scrolled {
+            background-color: rgba(26, 26, 26, 0.98);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+        }
+
+        .wave-shape {
+            display: none;
+        }
+
+        .mobile-menu {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-out;
+            background: rgba(12, 12, 12, 0.95);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .mobile-menu.open {
+            max-height: 500px;
+        }
+
+        /* Force dark theme override for card internals */
+        .blog-card .bg-white {
+            background-color: #0f0f0f !important;
+        }
+
+        .blog-card .text-gray-500,
+        .blog-card .text-gray-600,
+        .blog-card .text-gray-700,
+        .blog-card .text-gray-800 {
+            color: #d1d5db !important;
+        }
+
+        .blog-card .text-gray-900 {
+            color: #f3f4f6 !important;
+        }
+
+        .blog-card .bg-gray-900 {
+            background-color: #0f0f0f !important;
+        }
+    </style>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-G72KT5ZW2J"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-G72KT5ZW2J');
+    </script>
+    <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Sony A7C II Unlocked: Custom Firmware, 7K RAW, Open Gate and Anamorphic Video",
+    "description": "Sony A7C II beta tester Carl Tomich explores Benjamin’s independent custom firmware project, including persistent firmware, anamorphic desqueeze, experimental RAW and SSD recording.",
+    "url": "https://carltravels.com/sony-a7cii-hack.html",
+    "mainEntityOfPage": "https://carltravels.com/sony-a7cii-hack.html",
+    "author": {
+      "@type": "Person",
+      "name": "Carl Tomich",
+      "url": "https://carltravels.com/about.html",
+      "@id": "https://carltravels.com/about.html#carl-tomich"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Carl Tomich",
+      "url": "https://carltravels.com/about.html",
+      "@id": "https://carltravels.com/about.html#carl-tomich"
+    },
+    "image": "https://img.youtube.com/vi/WVDWBkjul4U/hqdefault.jpg",
+    "datePublished": "2026-12-30",
+    "dateModified": "2026-12-30",
+    "about": {
+      "@type": "Thing",
+      "name": "Sony A7C II Unlocked custom firmware"
+    },
+    "citation": [
+      "https://a7c2unlocked.com/",
+      "https://youtu.be/WVDWBkjul4U",
+      "https://youtu.be/r3eywRrn7zY"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://carltravels.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Creator Gear",
+        "item": "https://carltravels.com/gear.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Sony A7C II Unlocked",
+        "item": "https://carltravels.com/sony-a7cii-hack.html"
+      }
+    ]
+  }
+]
+</script>
+    <link rel="stylesheet" href="/assets/css/dark-theme-overrides.css">
+    <meta name="author" content="Carl Tomich">
+    <meta property="og:image" content="https://img.youtube.com/vi/WVDWBkjul4U/hqdefault.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="/assets/css/accessibility.css">
+    <link rel="alternate" type="application/rss+xml" title="Carl Travels RSS" href="/feed.xml">
+
+    <meta property="article:published_time" content="2026-12-30">
+    <meta property="article:modified_time" content="2026-12-30">
+    <meta name="twitter:title" content="Sony A7C II Unlocked: Custom Firmware, 7K RAW, Open Gate and Anamorphic Video">
+    <meta name="twitter:description" content="Sony A7C II beta tester Carl Tomich explores Benjamin’s independent custom firmware project, including persistent firmware, anamorphic desqueeze, experimental RAW and SSD recording.">
+    <meta name="twitter:image" content="https://img.youtube.com/vi/WVDWBkjul4U/hqdefault.jpg">
+    <link rel="stylesheet" href="/assets/css/cinema.css?v=20261022-2">
+<link rel="stylesheet" href="/assets/css/article-media.css?v=20261030">
+</head>
+<body class="text-gray-300" data-cinema-layout="article">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <!-- Navigation -->
+    <!-- Navigation -->
+    <!-- Cinema navigation: shared across the complete site. -->
+<nav id="navbar" class="navbar cinema-header" aria-label="Main navigation">
+ <div class="cinema-nav-shell">
+  <a class="cinema-wordmark" href="/" aria-label="Carl Travels home">CARL TRAVELS<span>FILMS. PEOPLE. PLACES.</span></a>
+  <div class="cinema-desktop-nav"><a class="cinema-nav-link" href="/destinations.html">Destinations</a>
+<a class="cinema-nav-link" href="/portfolio.html">Films</a>
+<a class="cinema-nav-link" href="/gear.html">My kit</a>
+<a class="cinema-nav-link" href="/about.html">About Carl</a>
+   <details class="cinema-more"><summary>More <span aria-hidden="true">+</span></summary><div class="cinema-more-links"><a class="cinema-nav-link" href="/blog.html">Blog &amp; field notes</a>
+<a class="cinema-nav-link" href="/media/">Media / Press</a>
+<a class="cinema-nav-link" href="/donate.html">Support the films</a>
+<a class="cinema-nav-link" href="/">Home</a></div></details>
+   <a class="cinema-work-link" href="/contact.html">Work with me <span aria-hidden="true">↗</span></a>
+  </div>
+  <button id="mobile-menu-button" class="cinema-menu-button" type="button" aria-label="Open navigation menu" aria-controls="mobile-menu" aria-expanded="false">Menu <i class="fas fa-bars" aria-hidden="true"></i></button>
+ </div>
+ <div id="mobile-menu" class="mobile-menu cinema-mobile-menu"><div class="cinema-mobile-links"><a class="cinema-nav-link" href="/destinations.html">Destinations</a>
+<a class="cinema-nav-link" href="/portfolio.html">Films</a>
+<a class="cinema-nav-link" href="/gear.html">My kit</a>
+<a class="cinema-nav-link" href="/about.html">About Carl</a>
+<a class="cinema-nav-link" href="/contact.html">Work with me</a>
+<a class="cinema-nav-link" href="/blog.html">Blog &amp; field notes</a>
+<a class="cinema-nav-link" href="/media/">Media / Press</a>
+<a class="cinema-nav-link" href="/donate.html">Support the films</a>
+<a class="cinema-nav-link" href="/">Home</a></div></div>
+</nav>
+
+    <main id="main-content" class="pt-28 pb-16 bg-[#0b0b0b]">
+<article class="max-w-5xl mx-auto px-6 space-y-8">
+<header class="max-w-4xl">
+<nav aria-label="Breadcrumb" class="text-sm text-gray-400 mb-4"><a href="/" class="underline">Home</a> / <a href="/gear.html" class="underline">Creator Gear</a> / <span aria-current="page">Sony A7C II Unlocked</span></nav>
+<p class="text-yellow-400 uppercase tracking-wide text-sm mb-3">Creator Gear / Custom Firmware</p>
+<h1 class="heading-font text-4xl md:text-6xl font-bold text-white mb-4 leading-tight">Sony A7C II Unlocked: Custom Firmware, 7K RAW, Open Gate and Anamorphic Video</h1>
+<p class="text-sm text-gray-400 mb-6">By <a href="/about.html" class="underline">Carl Tomich</a>, early beta tester | <time datetime="2026-12-30">December 30, 2026</time> | <a href="/editorial-policy.html" class="underline">Editorial policy</a></p>
+<p class="text-lg text-gray-300 mb-4">I bought the Sony A7C II because I wanted a full-frame camera small enough to take around the world. Now I'm helping test something that could make this little camera even more interesting for filmmakers: an independent custom firmware project called A7C II Unlocked.</p>
+<p class="text-gray-300 mb-6">My friend Benjamin, the developer behind Solo South, is working on new camera capabilities including in-camera anamorphic desqueeze, higher-resolution sensor readout and experimental RAW video. I’m involved on the beta-testing side, and I’ll be documenting the progress as the project develops.</p>
+<a href="https://a7c2unlocked.com/" class="inline-block px-6 py-3 bg-gradient-to-r from-yellow-500 to-amber-600 text-black rounded-full font-semibold hover:shadow-lg transition-all" target="_blank" rel="noopener">Follow A7C II Unlocked</a>
+</header>
+<section aria-labelledby="carl-video-title"><h2 id="carl-video-title" class="heading-font text-3xl text-white mb-4">My hands-on Sony A7C II firmware video</h2><div class="responsive-video glass-card rounded-3xl overflow-hidden"><iframe width="1280" height="720" src="https://www.youtube-nocookie.com/embed/WVDWBkjul4U" title="Carl Tomich — Sony A7C II Unlocked hands-on video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="mt-4"><a href="https://youtu.be/WVDWBkjul4U" class="text-yellow-300 hover:text-yellow-200 underline">Watch directly on YouTube</a></p></section>
+<aside class="glass-card rounded-3xl p-6 border-l-4 border-yellow-400"><h2 class="heading-font text-2xl text-white mb-2">Prototype, not a public download</h2><p>This is an independent project, not an official Sony firmware update. Private test builds can be unstable and can render a camera unusable. The developer is still validating recovery before a public release. Do not count on experimental features for paid shoots.</p></aside>
+<nav aria-label="Article contents" class="glass-card rounded-3xl p-6"><h2 class="heading-font text-2xl text-white mb-4">In this article</h2><ul class="grid sm:grid-cols-2 gap-3 text-yellow-300"><li><a href="#project" class="underline">What is A7C II Unlocked?</a></li><li><a href="#features" class="underline">Firmware feature status</a></li><li><a href="#anamorphic" class="underline">Anamorphic desqueeze</a></li><li><a href="#raw" class="underline">7K RAW, open gate and SSD recording</a></li><li><a href="#benjamin" class="underline">Benjamin’s developer video</a></li><li><a href="#timeline" class="underline">Development timeline</a></li><li><a href="#testing" class="underline">My testing priorities</a></li><li><a href="#faq" class="underline">Frequently asked questions</a></li></ul></nav>
+<section id="project" class="glass-card rounded-3xl p-6 md:p-8 review-copy"><h2 class="heading-font text-2xl md:text-3xl text-white mb-4">What is the Sony A7C II hack?</h2>
+<p>A7C II Unlocked is Benjamin’s independent firmware development project for the Sony A7C II. It builds on community research into Sony cameras and aims to extend what the hardware can do. The major distinction for me is that this is intended to be an installed firmware modification, with changes retained in internal camera memory after the camera is powered off.</p><p>You may have heard of <a href="https://github.com/ArcaneLantern" class="text-yellow-300 hover:text-yellow-200 underline">Arcane Lantern</a>. It is a separate community project. A7C II Unlocked should be understood on its own merits, with credit to the broader community whose work made this kind of development possible. Benjamin describes the project and its intended release model on <a href="https://a7c2unlocked.com/" class="text-yellow-300 hover:text-yellow-200 underline">the official project website</a>.</p><p>As a travel filmmaker, I’m interested in what I can actually use in the field: fewer external accessories, quicker framing decisions and more flexibility in the edit. The feature list is exciting, but stability matters every bit as much.</p></section>
+<section id="features" class="glass-card rounded-3xl p-6 md:p-8 review-copy"><h2 class="heading-font text-2xl md:text-3xl text-white mb-4">What works, what is being tested, and what is still coming?</h2>
+<p class="mb-4">Development snapshot as of <time datetime="2026-12-30">December 30, 2026</time>. The status below combines beta-project information and the developer’s published updates. These are not specifications for a shipping firmware release.</p><div class="overflow-x-auto"><table class="w-full text-left text-sm"><thead><tr class="border-b border-gray-700"><th scope="col" class="p-3 text-white">Feature</th><th scope="col" class="p-3 text-white">Status</th><th scope="col" class="p-3 text-white">What it means</th></tr></thead><tbody><tr class="border-b border-gray-800"><th scope="row" class="p-3 text-white font-semibold">Persistent internal firmware</th><td class="p-3 text-yellow-300 font-medium">In private testing</td><td class="p-3 text-gray-300">Designed to survive normal shutdowns and battery changes. No repeated cold-boot workaround.</td></tr><tr class="border-b border-gray-800"><th scope="row" class="p-3 text-white font-semibold">In-camera anamorphic desqueeze</th><td class="p-3 text-yellow-300 font-medium">Beta feature</td><td class="p-3 text-gray-300">A corrected image for framing. Desqueezed recording output is being tested; available modes depend on the build.</td></tr><tr class="border-b border-gray-800"><th scope="row" class="p-3 text-white font-semibold">7K-class RAW / full-sensor readout</th><td class="p-3 text-yellow-300 font-medium">Experimental milestone</td><td class="p-3 text-gray-300">Developer-reported frame capture into memory, not a finished recording mode.</td></tr><tr class="border-b border-gray-800"><th scope="row" class="p-3 text-white font-semibold">Open gate video</th><td class="p-3 text-yellow-300 font-medium">Development</td><td class="p-3 text-gray-300">Full-sensor capture is the goal. The project also reports a 1080p30 USB webcam implementation.</td></tr><tr class="border-b border-gray-800"><th scope="row" class="p-3 text-white font-semibold">Full-frame 4K at 60 fps</th><td class="p-3 text-yellow-300 font-medium">On hold</td><td class="p-3 text-gray-300">Early tests exposed image and camera-control problems; not ready for reliable shooting.</td></tr><tr class="border-b border-gray-800"><th scope="row" class="p-3 text-white font-semibold">RAW to an external USB-C SSD</th><td class="p-3 text-yellow-300 font-medium">In development</td><td class="p-3 text-gray-300">Sustained writing, file integrity and usable recording formats still need proving.</td></tr></tbody></table></div><p>For changes after this article, check <a href="https://a7c2unlocked.com/" class="text-yellow-300 hover:text-yellow-200 underline">Benjamin’s live build-status page</a>.</p></section>
+<section id="anamorphic" class="glass-card rounded-3xl p-6 md:p-8 review-copy"><h2 class="heading-font text-2xl md:text-3xl text-white mb-4">In-camera anamorphic desqueeze</h2>
+<figure class="video-still"><img src="/a7cii.jpg" alt="Sony A7C II camera rig used for filmmaking" width="1280" height="720" loading="lazy"><figcaption>My Sony A7C II filmmaking setup. The firmware could make certain anamorphic setups simpler.</figcaption></figure><p>One of the features I’m most excited about is anamorphic desqueeze. An anamorphic lens compresses the image horizontally. Seeing the corrected aspect ratio during filming helps with composition, faces and framing without needing to mentally compensate for the squeeze.</p><p>Having that correction inside the camera is especially interesting for a lightweight travel setup. An external monitor can already help with this, but reducing the amount of gear I need to carry is a real advantage. A recorded, already-desqueezed output could also simplify post-production if the beta feature proves reliable across its supported modes.</p></section>
+<section id="raw" class="glass-card rounded-3xl p-6 md:p-8 review-copy"><h2 class="heading-font text-2xl md:text-3xl text-white mb-4">7K RAW, open gate and direct SSD recording</h2>
+<p>Open gate refers to using a taller sensor readout instead of committing to the usual widescreen crop. For someone delivering both horizontal YouTube films and vertical reels, that extra height could help preserve framing options from a single shot.</p><p>Benjamin has shared a development milestone involving 7,040 × 4,688 frames at 24 frames per second, with a ten-second sequence reported in camera memory. That is encouraging for high-resolution sensor readout. It is not the same as having a completed RAW video file on an SSD, and I haven't independently validated the underlying frame data.</p><p>The next big challenge is getting those frames out of the camera consistently. Direct USB-C SSD recording would require reliable sustained throughput, frame timing, an editable file format, power management and acceptable temperatures. Until those are proven, I consider this a research milestone rather than a working production recorder.</p><p>Likewise, the developer’s public status page says full-frame 4K60 is currently paused following issues with the early implementation. I would not recommend buying a Sony A7C II based on that experimental mode.</p></section>
+<section id="benjamin" aria-labelledby="ben-video-title"><h2 id="ben-video-title" class="heading-font text-3xl text-white mb-4">Benjamin’s video: the developer’s perspective</h2><p class="mb-4">Benjamin is the person developing this firmware. Watch his own video for the technical story and follow Solo South for further demonstrations.</p><div class="responsive-video glass-card rounded-3xl overflow-hidden"><iframe width="1280" height="720" src="https://www.youtube-nocookie.com/embed/r3eywRrn7zY" title="Benjamin / Solo South — Sony A7C II Unlocked developer video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="mt-4"><a href="https://youtu.be/r3eywRrn7zY" class="text-yellow-300 hover:text-yellow-200 underline">Watch directly on YouTube</a></p></section>
+<section id="timeline" class="glass-card rounded-3xl p-6 md:p-8 review-copy"><h2 class="heading-font text-2xl md:text-3xl text-white mb-4">Development timeline</h2>
+<ul class="space-y-4 list-disc pl-5"><li><strong class="text-white">December 2026:</strong> I joined the early beta-testing work and began covering the independent firmware project.</li><li><strong class="text-white">December 27:</strong> Benjamin reported the high-resolution frame-capture experiment in memory. External recording remains a separate engineering challenge.</li><li><strong class="text-white">December 30:</strong> This article documents the project during private testing, with both the filmmaker and developer videos.</li><li><strong class="text-white">Next:</strong> broader recovery testing, additional camera validation and continued recording research. No public release date is confirmed.</li></ul></section>
+<section id="testing" class="glass-card rounded-3xl p-6 md:p-8 review-copy"><h2 class="heading-font text-2xl md:text-3xl text-white mb-4">What I want to test as a filmmaker</h2>
+<p>My goal is to see whether these features help in practical travel and documentary situations. A feature working briefly on a bench is exciting, but I also want to know whether I can rely on it over a whole day of filming.</p><ul class="list-disc pl-5 space-y-2 mt-4"><li>Check anamorphic framing and the recorded image against the original lens squeeze.</li><li>Measure reliability on longer recording sessions and after power cycles.</li><li>Check autofocus, audio synchronisation, heat, battery life and usability.</li><li>Verify whether experimental footage can move cleanly through DaVinci Resolve.</li></ul><p>I'll continue covering progress on <a href="https://www.youtube.com/@CarlTomichTech" class="text-yellow-300 hover:text-yellow-200 underline">my technology YouTube channel</a> and updating this article when there is something substantive to report.</p></section>
+<section id="faq" class="glass-card rounded-3xl p-6 md:p-8 review-copy"><h2 class="heading-font text-2xl md:text-3xl text-white mb-4">Frequently asked questions</h2>
+<div class="space-y-6"><div><h3 class="text-xl font-semibold text-white mb-2">Can I download the Sony A7C II hack now?</h3><p>Not yet. The project is in private testing. Follow the project site for release and tester announcements.</p></div><div><h3 class="text-xl font-semibold text-white mb-2">Does the firmware reset when I remove the battery?</h3><p>The project describes its firmware as persistent, installed in the camera’s internal memory instead of requiring the modification to be loaded at every startup.</p></div><div><h3 class="text-xl font-semibold text-white mb-2">Can the Sony A7C II shoot 7K RAW video now?</h3><p>The developer has reported high-resolution frame capture into memory. End-to-end RAW recording to a usable file is not yet established.</p></div><div><h3 class="text-xl font-semibold text-white mb-2">Does the hack enable uncropped 4K60?</h3><p>The developer has put that feature on hold after early tests revealed problems. Treat it as experimental.</p></div><div><h3 class="text-xl font-semibold text-white mb-2">Is this an official Sony update?</h3><p>No. It is an independent community firmware project. Modified firmware carries risks, including loss of camera functionality and possible implications for manufacturer support.</p></div><div><h3 class="text-xl font-semibold text-white mb-2">Will A7C II Unlocked be free?</h3><p>The project website describes the intended release as free and open source. The code is currently private while development and testing continue.</p></div></div></section>
+<section class="glass-card rounded-3xl p-6 md:p-8"><h2 class="heading-font text-3xl text-white mb-3">Follow the project</h2><p class="mb-5">Huge credit to Benjamin and the community researchers. If you own an A7C II and want to see where this goes, follow the developer’s updates alongside my own testing.</p><div class="flex flex-wrap gap-4"><a href="https://a7c2unlocked.com/" class="px-6 py-3 bg-yellow-400 text-black rounded-full font-semibold">A7C2Unlocked.com</a><a href="https://www.youtube.com/@CarlTomichTech" class="px-6 py-3 border border-yellow-400 text-yellow-300 rounded-full font-semibold">Carl Tomich Tech</a></div></section>
+<aside class="glass-card rounded-3xl p-6 md:p-8"><h2 class="heading-font text-2xl text-white mb-4">Related articles</h2><ul class="space-y-3"><li><a href="/sony-a7cii-review.html" class="text-yellow-300 hover:text-yellow-200 underline">My Sony A7C II review and cinema rig</a></li><li><a href="/gear.html" class="text-yellow-300 hover:text-yellow-200 underline">Browse Creator Gear</a></li><li><a href="/about.html" class="text-yellow-300 hover:text-yellow-200 underline">About Carl Tomich</a></li></ul></aside>
+</article></main>
+    <!-- Footer -->
+    <!-- Footer -->
+    <footer class="py-12" style="background: var(--dark); border-top: 1px solid var(--dark-3);">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="heading-font text-2xl mb-4" style="color: var(--primary);">CARL TOMICH</h3>
+                    <p class="mb-4 text-sm" style="color: var(--light);">
+                        Documentary Filmmaker
+                    </p>
+                    <p class="text-sm" style="color: var(--muted);">
+                        Engineering extreme life projects and turning them into films since 2014.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold mb-4" style="color: var(--light);">Films</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="https://www.youtube.com/watch?v=WjtMEQx34NE" target="_blank"
+                                class="nav-link">Busking for Berlin (2014)</a></li>
+                        <li><a href="https://www.youtube.com/watch?v=6iDgajITe6Q" target="_blank" class="nav-link">A
+                                Sail Untold (2022)</a></li>
+                        <li><a href="https://www.youtube.com/watch?v=S8L4Hmwkgiw" target="_blank" class="nav-link">Busk
+                                Life (2024)</a></li>
+                        <li><a href="/films/martial-arts-documentary.html" class="nav-link">Martial Arts Doc (In Production)</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold mb-4" style="color: var(--light);">Explore</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="/about.html" class="nav-link">About</a></li>
+                        <li><a href="/contact.html" class="nav-link">Contact</a></li>
+                        <li><a href="/blog.html" class="nav-link">Blog</a></li>
+                        <li><a href="/gear.html" class="nav-link">Creator Gear</a></li>
+                        <li><a href="/destinations.html" class="nav-link">Honest Guides</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold mb-4" style="color: var(--light);">Connect</h3>
+                    <div class="flex space-x-4 mb-4">
+                        <a aria-label="Carl Tomich on YouTube" href="https://www.youtube.com/@TheCarlTomich" target="_blank" class="nav-link text-2xl"><i
+                                class="fab fa-youtube"></i></a>
+                        <a aria-label="Carl Tomich on Instagram" href="https://www.instagram.com/carlostomich/" target="_blank" class="nav-link text-2xl"><i
+                                class="fab fa-instagram"></i></a>
+                        <a aria-label="Carl Tomich on IMDb" href="https://www.imdb.com/name/nm6869150/" target="_blank" class="nav-link text-2xl"><i
+                                class="fab fa-imdb"></i></a>
+                    </div>
+                    <a href="mailto:watchcarltravel@gmail.com" class="nav-link text-sm">watchcarltravel@gmail.com</a>
+                </div>
+            </div>
+
+            <div class="border-t mt-12 pt-8 flex flex-col md:flex-row justify-between items-center"
+                style="border-color: var(--dark-3);">
+                <p class="text-sm mb-4 md:mb-0" style="color: var(--muted);">
+                    © 2026 Carl Tomich. All rights reserved.
+                </p>
+                <div class="flex space-x-6">
+                    <a href="/contact.html" class="text-sm nav-link">Contact</a>
+                    <a href="/privacy-policy.html" class="text-sm nav-link">Privacy Policy</a>
+                    <a href="/affiliate-disclosure.html" class="text-sm nav-link">Affiliate Disclosure</a>
+                    <a href="/editorial-policy.html" class="text-sm nav-link">Editorial Policy</a>
+                    <a href="/terms-and-conditions.html" class="text-sm nav-link">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobile-menu-button').addEventListener('click', function () {
+            document.getElementById('mobile-menu').classList.toggle('open');
+        });
+        window.addEventListener('scroll', function () {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 10) { nav.classList.add('scrolled'); } else { nav.classList.remove('scrolled'); }
+        });
+    </script>
+    <script src="/assets/js/site.js?v=20261022-2" defer></script>
+</body>
+
+</html>
+
